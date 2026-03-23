@@ -1,16 +1,22 @@
-# React + Vite
+🍔 Sistema de Reserva de Produtos - Cantina SENAI
+Este projeto foi desenvolvido como uma atividade prática com o objetivo de treinar habilidades em desenvolvimento front-end.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+📌 Sobre o projeto
+A proposta do site é simular um sistema de reserva de produtos da cantina do SENAI, permitindo que os alunos façam seus pedidos antecipadamente, evitando filas e otimizando o tempo nos intervalos.
 
-Currently, two official plugins are available:
+🚀 Funcionalidades
+Visualização dos produtos disponíveis
+Seleção de itens para reserva
+Interface simples e intuitiva
+Simulação de pedido (front-end)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+🛠️ Tecnologias utilizadas
+HTML
+CSS
+JavaScript
 
-## React Compiler
+⚠️ Observação
+Este projeto é apenas uma simulação e não possui integração com back-end ou sistema de pagamento.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+👥 Autores
+Projeto desenvolvido em grupo para fins educacionais no SENAI.
